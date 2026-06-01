@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Recurse -Depth 3 | Select-Object Mode, FullName | ForEach-Object { $_.FullName.Replace\\(\"$PWD\\\\\", \"\"\\) })"
+    ]
+  }
+}
